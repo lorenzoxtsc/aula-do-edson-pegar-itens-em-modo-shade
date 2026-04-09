@@ -1,0 +1,1 @@
+# aula-do-edson-pegar-itens-em-modo-shade
